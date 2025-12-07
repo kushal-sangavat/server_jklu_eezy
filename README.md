@@ -52,7 +52,7 @@ The backend handles all business logic, data storage, authentication, and API re
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/server_jklu_eezy.git
+git clone https://github.com/kushal-sangavat/server_jklu_eezy.git
 cd server_jklu_eezy
 ```
 ## 2️⃣ Install Dependencies
